@@ -1,0 +1,5 @@
+{
+  "name": "streamlitMaillots",
+  "description": "An advanced AI-powered tool to generate and refine photorealistic images for design portfolios. Upload garment designs, model references, and background images to create unique artistic photos.",
+  "requestFramePermissions": []
+}
